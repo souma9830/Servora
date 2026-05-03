@@ -1,15 +1,20 @@
 import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
+import connectDB from './config/db.js';
 import authRoutes from './routes/authRoutes.js';
 
-dotenv.config();
+dotenv.config({ path: '../.env' }); // Adjust if .env is in server root
 
 const app = express();
 
 // Middleware
 app.use(cors());
 app.use(express.json());
+
+// Connect to Database
+// TODO: Uncomment when ready to connect to MongoDB
+// connectDB();
 
 // Routes
 app.use('/api/auth', authRoutes);
