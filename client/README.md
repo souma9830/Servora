@@ -1,6 +1,6 @@
-# FixNearby Frontend (Open Source Starter)
+# Servora Frontend (Open Source Starter)
 
-This is the frontend template for the FixNearby open-source project, built with React (Vite) and Tailwind CSS.
+This is the frontend template for the Servora open-source project, built with React (Vite) and Tailwind CSS.
 
 ## Folder Structure
 

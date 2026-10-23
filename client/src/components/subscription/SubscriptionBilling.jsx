@@ -96,7 +96,7 @@ const SubscriptionBilling = () => {
         {/* Customer Plus Plan */}
         <div className={`bg-slate-950 p-6 rounded-2xl border space-y-4 ${subscription?.planTier === 'customer_plus' ? 'border-emerald-500 ring-1 ring-emerald-500' : 'border-slate-800'}`}>
           <div className="flex items-center justify-between">
-            <h3 className="font-bold text-white text-base">FixNearby Plus</h3>
+            <h3 className="font-bold text-white text-base">Servora Plus</h3>
             <span className="bg-emerald-500/20 text-emerald-300 text-[10px] font-bold px-2 py-0.5 rounded-full border border-emerald-500/30">Popular</span>
           </div>
           <p className="text-2xl font-black text-emerald-400">${billingCycle === 'annual' ? '99' : '12'} <span className="text-xs text-slate-400 font-normal">/ {billingCycle}</span></p>

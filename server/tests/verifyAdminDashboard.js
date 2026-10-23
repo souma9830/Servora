@@ -19,7 +19,7 @@ import { getAdminStats, getAdminUsers, banUser } from '../controllers/adminContr
 async function testAdminBackend() {
   console.log('--- Testing Admin Dashboard Backend ---');
   try {
-    const mongoUri = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/fixnearby';
+    const mongoUri = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/Servora';
     await mongoose.connect(mongoUri);
     console.log(' Connected to MongoDB:', mongoose.connection.name);
 

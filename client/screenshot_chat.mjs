@@ -17,11 +17,11 @@ await page.evaluate(() => {
   const mockUser = {
     _id: 'demo-user-001',
     name: 'Demo User',
-    email: 'demo@fixnearby.com',
+    email: 'demo@Servora.com',
     role: 'user',
     token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRlbW8tdXNlci0wMDEiLCJyb2xlIjoidXNlciIsImlhdCI6MTcwMDAwMDAwMCwiZXhwIjo5OTk5OTk5OTk5fQ.mock_signature'
   };
-  localStorage.setItem('fixnearby_user', JSON.stringify(mockUser));
+  localStorage.setItem('Servora_user', JSON.stringify(mockUser));
 });
 
 // Now navigate to chat page

@@ -94,7 +94,7 @@ const Feedback = () => {
 
             <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
               Share Your Experience with{" "}
-              <span className="text-[#0056D2]">FixNearby</span>
+              <span className="text-[#0056D2]">Servora</span>
             </h1>
 
             <p className="mt-6 text-lg sm:text-xl text-slate-600 leading-relaxed">

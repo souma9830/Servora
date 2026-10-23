@@ -144,7 +144,7 @@ const ReferralDashboard = () => {
             Referral & Rewards Program
           </h1>
           <p className="text-blue-100 text-sm sm:text-base mt-2 leading-relaxed">
-            Invite your friends to FixNearby! When they register or book a service, you both receive <strong>₹500 in FixNearby wallet credits</strong>. Workers also earn monthly milestone bonuses and badges!
+            Invite your friends to Servora! When they register or book a service, you both receive <strong>₹500 in Servora wallet credits</strong>. Workers also earn monthly milestone bonuses and badges!
           </p>
         </div>
       </div>
@@ -335,7 +335,7 @@ const ReferralDashboard = () => {
                 </div>
                 <div className="flex gap-3">
                   <div className="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 dark:bg-emerald-500/20 dark:text-emerald-400 font-bold flex items-center justify-center shrink-0">3</div>
-                  <p><strong className="text-gray-900 dark:text-white">Get Credited ₹500:</strong> Once your friend completes a booking, ₹500 is automatically credited to your FixNearby Wallet!</p>
+                  <p><strong className="text-gray-900 dark:text-white">Get Credited ₹500:</strong> Once your friend completes a booking, ₹500 is automatically credited to your Servora Wallet!</p>
                 </div>
               </div>
             </div>

@@ -1,12 +1,12 @@
-# FixNearby REST API Technical Specification
+# Servora REST API Technical Specification
 
 ## Overview
-This document defines the REST API endpoints, schemas, authentication contracts, and error structures for the FixNearby Hyperlocal Service Platform.
+This document defines the REST API endpoints, schemas, authentication contracts, and error structures for the Servora Hyperlocal Service Platform.
 
 ## Base URL
 ```
 Development: http://localhost:5000/api
-Production:  https://api.fixnearby.com/api
+Production:  https://api.Servora.com/api
 ```
 
 ## Authentication & Headers

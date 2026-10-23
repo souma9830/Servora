@@ -156,7 +156,7 @@ const WorkerLogin = () => {
       if (response?.token) {
         const workerData = response.worker || response;
         localStorage.setItem(
-          "fixnearby_user",
+          "Servora_user",
           JSON.stringify({
             _id: workerData.id || workerData._id,
             name: workerData.name,
@@ -402,7 +402,7 @@ const WorkerLogin = () => {
           onSuccess={(authData) => {
             if (authData?.token) {
               localStorage.setItem(
-                "fixnearby_user",
+                "Servora_user",
                 JSON.stringify({
                   _id: authData._id,
                   name: authData.name,

@@ -23,7 +23,7 @@ try {
  */
 export const generateSecret = async (accountLabel) => {
   const secret = authenticator.generateSecret();
-  const otpauthUrl = authenticator.keyuri(accountLabel || 'User', 'FixNearby', secret);
+  const otpauthUrl = authenticator.keyuri(accountLabel || 'User', 'Servora', secret);
   const qrCodeUrl = await QRCode.toDataURL(otpauthUrl);
 
   return {

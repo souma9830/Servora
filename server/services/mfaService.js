@@ -5,11 +5,11 @@ import crypto from 'crypto';
  */
 
 // Generate a random 32-character base32 secret for TOTP
-export const generateTotpSecret = (userEmail = 'user@fixnearby.com') => {
+export const generateTotpSecret = (userEmail = 'user@Servora.com') => {
   const secretBytes = crypto.randomBytes(20);
   const base32Secret = secretBytes.toString('hex').toUpperCase().slice(0, 32);
 
-  const otpauthUrl = `otpauth://totp/FixNearby:${encodeURIComponent(userEmail)}?secret=${base32Secret}&issuer=FixNearby`;
+  const otpauthUrl = `otpauth://totp/Servora:${encodeURIComponent(userEmail)}?secret=${base32Secret}&issuer=Servora`;
 
   return {
     secret: base32Secret,

@@ -1,6 +1,6 @@
 openapi: 3.0.0
 info:
-  title: FixNearby API Documentation
+  title: Servora API Documentation
   description: API endpoints specification for local service discovery, booking, and workers.
   version: 1.0.0
 paths:

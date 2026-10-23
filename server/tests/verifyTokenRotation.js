@@ -4,7 +4,7 @@ import RefreshToken from '../models/RefreshToken.js';
 
 async function runTest() {
   console.log("=== STARTING DUAL TOKEN JWT REFRESH ROTATION INTEGRATION TEST ===");
-  await mongoose.connect(process.env.MONGO_URI || 'mongodb://localhost:27017/fixnearby_test');
+  await mongoose.connect(process.env.MONGO_URI || 'mongodb://localhost:27017/Servora_test');
 
   const mockUserId = new mongoose.Types.ObjectId();
 

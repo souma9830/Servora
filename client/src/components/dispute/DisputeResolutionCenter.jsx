@@ -58,7 +58,7 @@ export default function DisputeResolutionCenter({ bookingId, respondentId }) {
         </div>
         <div>
           <h3 className="text-xl font-bold text-gray-900 dark:text-white">Service Dispute & Resolution Portal</h3>
-          <p className="text-xs text-gray-500">File a claim under FixNearby Service Guarantee</p>
+          <p className="text-xs text-gray-500">File a claim under Servora Service Guarantee</p>
         </div>
       </div>
 

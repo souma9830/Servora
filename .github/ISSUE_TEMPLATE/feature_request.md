@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: Suggest an idea or enhancement for FixNearby
+about: Suggest an idea or enhancement for Servora
 title: '[FEAT] '
 labels: 'enhancement'
 assignees: ''

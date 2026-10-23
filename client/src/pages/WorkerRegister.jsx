@@ -299,7 +299,7 @@ const WorkerRegister = () => {
             </h2>
 
             <p className="text-gray-500 mt-2 text-sm">
-              Register your service profile on FixNearby
+              Register your service profile on Servora
             </p>
           </div>
 

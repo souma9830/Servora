@@ -49,7 +49,7 @@ const LoyaltyRewardsPortal = () => {
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 bg-amber-500/20 text-amber-300 border border-amber-500/30 rounded-full text-xs font-bold uppercase tracking-wider mb-2">
             <Trophy size={14} />
-            FixNearby Customer VIP Loyalty Club
+            Servora Customer VIP Loyalty Club
           </div>
           <h1 className="text-3xl font-black text-white tracking-tight">Customer Rewards & Tier Portal</h1>
           <p className="text-xs text-slate-400 mt-1">Earn XP points on every service booking, unlock VIP tiers, and redeem discount vouchers</p>

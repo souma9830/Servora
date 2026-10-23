@@ -38,7 +38,7 @@ const referralSchema = new mongoose.Schema({
   },
   utmSource: {
     type: String,
-    default: 'fixnearby'
+    default: 'Servora'
   },
   utmMedium: {
     type: String,

@@ -83,7 +83,7 @@ const runTests = async () => {
 
 // Check if run directly
 if (process.argv[1] && process.argv[1].endsWith('verifyIssues.js')) {
-  mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/FixNearby')
+  mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/Servora')
     .then(async () => {
       await runTests();
       await mongoose.disconnect();

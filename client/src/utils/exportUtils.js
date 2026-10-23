@@ -83,7 +83,7 @@ export const exportToPDFReport = ({ title, date, metrics, tableHeaders, tableDat
     <!DOCTYPE html>
     <html>
       <head>
-        <title>${title} - FixNearby Report</title>
+        <title>${title} - Servora Report</title>
         <style>
           body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; padding: 30px; color: #0f172a; }
           .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #2563eb; padding-bottom: 15px; margin-bottom: 20px; }
@@ -102,7 +102,7 @@ export const exportToPDFReport = ({ title, date, metrics, tableHeaders, tableDat
         </div>
         <div class="header">
           <div>
-            <div class="logo">FixNearby</div>
+            <div class="logo">Servora</div>
             <div class="meta">Multi-Vendor Platform Admin Executive Report</div>
           </div>
           <div style="text-align: right;">

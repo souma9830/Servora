@@ -17,11 +17,11 @@ await page.evaluate(() => {
   const mockAdmin = {
     _id: 'admin-user-999',
     name: 'System Admin',
-    email: 'admin@fixnearby.com',
+    email: 'admin@Servora.com',
     role: 'admin',
     token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFkbWluLXVzZXItOTk5Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzAwMDAwMDAwLCJleHAiOjk5OTk5OTk5OTl9.mock_signature'
   };
-  localStorage.setItem('fixnearby_user', JSON.stringify(mockAdmin));
+  localStorage.setItem('Servora_user', JSON.stringify(mockAdmin));
 });
 
 // Navigate to admin moderation

@@ -1,6 +1,6 @@
 export const createWorkerShareData = (worker, origin = globalThis.location?.origin || '') => ({
-  title: `${worker.name} on FixNearby`,
-  text: `View ${worker.name}, ${worker.profession}, on FixNearby.`,
+  title: `${worker.name} on Servora`,
+  text: `View ${worker.name}, ${worker.profession}, on Servora.`,
   url: `${origin}/worker/${worker._id || worker.id}`,
 });
 

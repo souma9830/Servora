@@ -9,7 +9,7 @@ const calendar = createBookingCalendarEvent({
   scheduledTime: '2026-08-04T10:30:00.000Z',
 }, new Date('2026-08-03T08:00:00.000Z'));
 
-assert.match(calendar, /UID:booking-42@fixnearby/);
+assert.match(calendar, /UID:booking-42@Servora/);
 assert.match(calendar, /DTSTAMP:20260803T080000Z/);
 assert.match(calendar, /DTSTART:20260804T103000Z/);
 assert.match(calendar, /DTEND:20260804T113000Z/);

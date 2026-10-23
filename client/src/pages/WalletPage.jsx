@@ -188,7 +188,7 @@ export const WalletPage = () => {
               </div>
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-slate-400">
-                  FixNearby Digital Pass
+                  Servora Digital Pass
                 </p>
                 <p className="text-xs text-blue-300 font-semibold">{user?.name || "Verified Member"}</p>
               </div>

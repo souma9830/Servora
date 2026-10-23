@@ -37,7 +37,7 @@ const ChatPage = () => {
   useDocumentTitle('Chat');
 
   useEffect(() => {
-    const raw = localStorage.getItem('fixnearby_user');
+    const raw = localStorage.getItem('Servora_user');
     let token = '';
     if (raw) {
       try {

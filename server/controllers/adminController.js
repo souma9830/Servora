@@ -196,7 +196,7 @@ export const getAdminStats = async (req, res) => {
     const systemHealth = {
       status: dbState === 1 ? 'operational' : 'degraded',
       dbStatus: dbState === 1 ? 'Connected' : 'Disconnected',
-      dbName: mongoose.connection.name || 'fixnearby',
+      dbName: mongoose.connection.name || 'Servora',
       uptimeSeconds: Math.floor(process.uptime()),
       memoryHeapMB: (memUsage.heapUsed / 1024 / 1024).toFixed(2),
       nodeVersion: process.version,

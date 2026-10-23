@@ -22,7 +22,7 @@ async function runTests() {
 
   // 1. Connect DB
   console.log('Connecting to database...');
-  await mongoose.connect(process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/FixNearby');
+  await mongoose.connect(process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/Servora');
   console.log('Connected to MongoDB.');
 
   const testUserEmail = 'test_wallet_user@example.com';

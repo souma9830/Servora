@@ -17,21 +17,21 @@ export const createBookingCalendarEvent = (booking, now = new Date()) => {
   const end = new Date(start.getTime() + 60 * 60 * 1000);
   const bookingId = booking.id || booking._id || 'booking';
   const service = booking.service || 'Service appointment';
-  const worker = booking.worker || 'FixNearby professional';
+  const worker = booking.worker || 'Servora professional';
 
   return [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//FixNearby//Booking Calendar//EN',
+    'PRODID:-//Servora//Booking Calendar//EN',
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     'BEGIN:VEVENT',
-    `UID:${escapeIcsText(bookingId)}@fixnearby`,
+    `UID:${escapeIcsText(bookingId)}@Servora`,
     `DTSTAMP:${toIcsTimestamp(now)}`,
     `DTSTART:${toIcsTimestamp(start)}`,
     `DTEND:${toIcsTimestamp(end)}`,
     `SUMMARY:${escapeIcsText(`${service} with ${worker}`)}`,
-    `DESCRIPTION:${escapeIcsText(`FixNearby booking ${bookingId}. Status: ${booking.status || 'Scheduled'}.`)}`,
+    `DESCRIPTION:${escapeIcsText(`Servora booking ${bookingId}. Status: ${booking.status || 'Scheduled'}.`)}`,
     'END:VEVENT',
     'END:VCALENDAR',
     '',
@@ -44,7 +44,7 @@ export const downloadBookingCalendarEvent = (booking) => {
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;
-  link.download = `fixnearby-booking-${booking.id || booking._id || 'appointment'}.ics`;
+  link.download = `Servora-booking-${booking.id || booking._id || 'appointment'}.ics`;
   document.body.appendChild(link);
   link.click();
   link.remove();

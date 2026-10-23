@@ -27,7 +27,7 @@ export default function WarrantyClaimModal({ bookingId, originalWorkerId, onClos
     <div className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4 z-50">
       <div className="bg-white dark:bg-gray-800 rounded-2xl max-w-lg w-full p-6 shadow-2xl space-y-4">
         <div className="flex justify-between items-center border-b pb-3 dark:border-gray-700">
-          <h3 className="text-lg font-bold text-gray-900 dark:text-white">30-Day FixNearby Service Guarantee Claim</h3>
+          <h3 className="text-lg font-bold text-gray-900 dark:text-white">30-Day Servora Service Guarantee Claim</h3>
           <button onClick={onClose} className="text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 text-xl font-bold">×</button>
         </div>
 

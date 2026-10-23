@@ -60,7 +60,7 @@ export const sendReferralInvite = async (req, res) => {
 
     // Build UTM-tracked share link
     const baseUrl = process.env.CLIENT_URL || 'http://localhost:5173';
-    const utmSource = 'fixnearby';
+    const utmSource = 'Servora';
     const utmMedium = 'referral_program';
     const utmCampaign = 'invite_friends';
     const shareUrl = `${baseUrl}/register?ref=${referralCode}&utm_source=${utmSource}&utm_medium=${utmMedium}&utm_campaign=${utmCampaign}`;
@@ -87,16 +87,16 @@ export const sendReferralInvite = async (req, res) => {
     try {
       await sendEmail({
         toEmail: normalizedEmail,
-        subject: `${req.user.name} invited you to FixNearby — Get ₹500 Discount Credit!`,
+        subject: `${req.user.name} invited you to Servora — Get ₹500 Discount Credit!`,
         htmlContent: `
           <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; color: #1e293b;">
             <div style="background-color: #2563eb; padding: 20px; border-radius: 12px 12px 0 0; text-align: center;">
-              <h1 style="color: #ffffff; margin: 0; font-size: 24px;">FixNearby Referral</h1>
+              <h1 style="color: #ffffff; margin: 0; font-size: 24px;">Servora Referral</h1>
             </div>
             <div style="background-color: #f8fafc; padding: 24px; border: 1px solid #e2e8f0; border-top: none; border-radius: 0 0 12px 12px;">
               <h2 style="color: #0f172a; font-size: 20px; margin-top: 0;">You've been invited by ${req.user.name}!</h2>
               <p style="font-size: 15px; line-height: 1.6; color: #475569;">
-                Join FixNearby today using <strong>${req.user.name}'s</strong> personal referral invitation to receive <strong>₹500 in FixNearby wallet credits</strong> for your first home repair service!
+                Join Servora today using <strong>${req.user.name}'s</strong> personal referral invitation to receive <strong>₹500 in Servora wallet credits</strong> for your first home repair service!
               </p>
               <div style="text-align: center; margin: 30px 0;">
                 <a href="${shareUrl}" style="background-color: #2563eb; color: #ffffff; padding: 14px 28px; font-weight: 700; text-decoration: none; border-radius: 8px; font-size: 16px; display: inline-block;">
@@ -119,7 +119,7 @@ export const sendReferralInvite = async (req, res) => {
       try {
         await sendSMS({
           toPhone: referredPhone,
-          message: `Hello! ${req.user.name} invited you to FixNearby. Register via ${shareUrl} to get ₹500 wallet credit for home repair services!`
+          message: `Hello! ${req.user.name} invited you to Servora. Register via ${shareUrl} to get ₹500 wallet credit for home repair services!`
         });
       } catch (smsErr) {
         console.warn('[Referral] SMS notification suppressed or failed:', smsErr.message);
@@ -148,7 +148,7 @@ export const getReferralStats = async (req, res) => {
     const referralCode = await getOrCreateReferralCode(req.user);
 
     const baseUrl = process.env.CLIENT_URL || 'http://localhost:5173';
-    const utmSource = 'fixnearby';
+    const utmSource = 'Servora';
     const utmMedium = 'referral_program';
     const utmCampaign = 'invite_friends';
     const shareUrl = `${baseUrl}/register?ref=${referralCode}&utm_source=${utmSource}&utm_medium=${utmMedium}&utm_campaign=${utmCampaign}`;

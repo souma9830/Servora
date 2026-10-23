@@ -38,20 +38,20 @@ const processJob = async (job) => {
       if (prefs.email && userObj.email) {
         await sendEmail({
           toEmail: userObj.email,
-          subject: 'Welcome to FixNearby!',
-          htmlContent: `<h2>Welcome ${userObj.name}!</h2><p>Thank you for registering with FixNearby. We are excited to have you on board!</p>`
+          subject: 'Welcome to Servora!',
+          htmlContent: `<h2>Welcome ${userObj.name}!</h2><p>Thank you for registering with Servora. We are excited to have you on board!</p>`
         });
       }
 
       if (prefs.sms && userObj.contact) {
         await sendSMS({
           toPhone: userObj.contact,
-          message: `Hello ${userObj.name}, welcome to FixNearby! Your account has been registered successfully.`
+          message: `Hello ${userObj.name}, welcome to Servora! Your account has been registered successfully.`
         });
       } else if (prefs.sms && userObj.phone) {
         await sendSMS({
           toPhone: userObj.phone,
-          message: `Hello ${userObj.name}, welcome to FixNearby! Your account has been registered successfully.`
+          message: `Hello ${userObj.name}, welcome to Servora! Your account has been registered successfully.`
         });
       }
 
@@ -78,7 +78,7 @@ const processJob = async (job) => {
         if (userPrefs.email && user.email) {
           await sendEmail({
             toEmail: user.email,
-            subject: 'Booking Confirmation - FixNearby',
+            subject: 'Booking Confirmation - Servora',
             htmlContent: `<h2>Booking Confirmed!</h2><p>Your booking for service <strong>${booking.service}</strong> with worker <strong>${worker.name}</strong> is confirmed.</p><p>Price: ₹${booking.price}</p>`
           });
         }
@@ -87,7 +87,7 @@ const processJob = async (job) => {
         if (userPrefs.sms && (user.contact || user.phone)) {
           await sendSMS({
             toPhone: user.contact || user.phone,
-            message: `FixNearby Booking Confirmed! Service: ${booking.service} with ${worker.name}. Price: ₹${booking.price}.`
+            message: `Servora Booking Confirmed! Service: ${booking.service} with ${worker.name}. Price: ₹${booking.price}.`
           });
         }
 
@@ -122,7 +122,7 @@ const processJob = async (job) => {
         if (workerPrefs.email && worker.email) {
           await sendEmail({
             toEmail: worker.email,
-            subject: 'New Booking Assigned - FixNearby',
+            subject: 'New Booking Assigned - Servora',
             htmlContent: `<h2>New Booking Assigned</h2><p>You have a new booking for service <strong>${booking.service}</strong> with customer <strong>${user.name}</strong>.</p><p>Price: ₹${booking.price}</p>`
           });
         }
@@ -131,7 +131,7 @@ const processJob = async (job) => {
         if (workerPrefs.sms && (worker.contact || worker.phone)) {
           await sendSMS({
             toPhone: worker.contact || worker.phone,
-            message: `FixNearby New Booking! Service: ${booking.service} with customer ${user.name}. Price: ₹${booking.price}.`
+            message: `Servora New Booking! Service: ${booking.service} with customer ${user.name}. Price: ₹${booking.price}.`
           });
         }
 
@@ -184,7 +184,7 @@ const processJob = async (job) => {
         if (prefs.sms && (user.contact || user.phone)) {
           await sendSMS({
             toPhone: user.contact || user.phone,
-            message: `FixNearby Booking Status: ${booking.service} updated to ${newStatus}.`
+            message: `Servora Booking Status: ${booking.service} updated to ${newStatus}.`
           });
         }
 
@@ -253,7 +253,7 @@ const processJob = async (job) => {
         if (userPrefs.email && user.email) {
           await sendEmail({
             toEmail: user.email,
-            subject: 'Upcoming Booking Reminder - FixNearby',
+            subject: 'Upcoming Booking Reminder - Servora',
             htmlContent: `<h2>Booking Reminder</h2><p>This is a reminder that your booking for service <strong>${booking.service}</strong> with worker <strong>${worker.name}</strong> is scheduled for <strong>${new Date(booking.scheduledTime).toLocaleString()}</strong>.</p>`
           });
         }
@@ -261,7 +261,7 @@ const processJob = async (job) => {
         if (userPrefs.sms && (user.contact || user.phone)) {
           await sendSMS({
             toPhone: user.contact || user.phone,
-            message: `FixNearby Booking Reminder! Service: ${booking.service} with ${worker.name} is scheduled for ${new Date(booking.scheduledTime).toLocaleString()}.`
+            message: `Servora Booking Reminder! Service: ${booking.service} with ${worker.name} is scheduled for ${new Date(booking.scheduledTime).toLocaleString()}.`
           });
         }
 
@@ -308,7 +308,7 @@ const processJob = async (job) => {
         if (userPrefs.email && user.email) {
           await sendEmail({
             toEmail: user.email,
-            subject: 'Booking Rescheduled - FixNearby',
+            subject: 'Booking Rescheduled - Servora',
             htmlContent: `<h2>Booking Rescheduled</h2><p>Your booking for service <strong>${booking.service}</strong> has been rescheduled to <strong>${new Date(booking.scheduledTime).toLocaleString()}</strong>.</p>`
           });
         }
@@ -316,7 +316,7 @@ const processJob = async (job) => {
         if (userPrefs.sms && (user.contact || user.phone)) {
           await sendSMS({
             toPhone: user.contact || user.phone,
-            message: `FixNearby: Booking rescheduled successfully. Service: ${booking.service} is now scheduled for ${new Date(booking.scheduledTime).toLocaleString()}.`
+            message: `Servora: Booking rescheduled successfully. Service: ${booking.service} is now scheduled for ${new Date(booking.scheduledTime).toLocaleString()}.`
           });
         }
 
@@ -347,7 +347,7 @@ const processJob = async (job) => {
         if (workerPrefs.email && worker.email) {
           await sendEmail({
             toEmail: worker.email,
-            subject: 'Booking Rescheduled - FixNearby',
+            subject: 'Booking Rescheduled - Servora',
             htmlContent: `<h2>Booking Rescheduled</h2><p>Your booking for service <strong>${booking.service}</strong> with customer <strong>${user.name}</strong> has been rescheduled to <strong>${new Date(booking.scheduledTime).toLocaleString()}</strong>.</p>`
           });
         }
@@ -355,7 +355,7 @@ const processJob = async (job) => {
         if (workerPrefs.sms && (worker.contact || worker.phone)) {
           await sendSMS({
             toPhone: worker.contact || worker.phone,
-            message: `FixNearby: Booking rescheduled. Service: ${booking.service} with ${user.name} is now scheduled for ${new Date(booking.scheduledTime).toLocaleString()}.`
+            message: `Servora: Booking rescheduled. Service: ${booking.service} with ${user.name} is now scheduled for ${new Date(booking.scheduledTime).toLocaleString()}.`
           });
         }
 
@@ -395,14 +395,14 @@ const processJob = async (job) => {
         if (prefs.email && user.email) {
           await sendEmail({
             toEmail: user.email,
-            subject: 'Civic Report Received - FixNearby',
+            subject: 'Civic Report Received - Servora',
             htmlContent: `<h2>Civic Report Submitted</h2><p>Thank you for reporting <strong>${issue.title}</strong> in the category <strong>${issue.category}</strong>. Our team is looking into it.</p>`
           });
         }
         if (prefs.sms && (user.contact || user.phone)) {
           await sendSMS({
             toPhone: user.contact || user.phone,
-            message: `FixNearby: Your civic report for "${issue.title}" has been received. Thank you!`
+            message: `Servora: Your civic report for "${issue.title}" has been received. Thank you!`
           });
         }
         if (prefs.push) {
@@ -432,7 +432,7 @@ const processJob = async (job) => {
         if (prefs.sms && (user.contact || user.phone)) {
           await sendSMS({
             toPhone: user.contact || user.phone,
-            message: `FixNearby Report Update: "${issue.title}" is now "${newStatus}".`
+            message: `Servora Report Update: "${issue.title}" is now "${newStatus}".`
           });
         }
         if (prefs.push) {

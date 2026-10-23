@@ -1,4 +1,4 @@
-export const RECENT_WORKERS_KEY = 'fixnearby_recent_workers';
+export const RECENT_WORKERS_KEY = 'Servora_recent_workers';
 export const MAX_RECENT_WORKERS = 6;
 
 const getId = (worker) => worker?._id || worker?.id;

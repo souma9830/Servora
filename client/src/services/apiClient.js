@@ -55,12 +55,12 @@ api.interceptors.response.use(
       console.error(`[API ERROR] ${method} ${url} failed after ${duration.toFixed(0)}ms`);
     }
     if (error.response?.status === 401) {
-      const raw = localStorage.getItem("fixnearby_user");
+      const raw = localStorage.getItem("Servora_user");
       if (raw) {
         try {
           const userData = JSON.parse(raw);
           if (userData?.token) {
-            localStorage.removeItem("fixnearby_user");
+            localStorage.removeItem("Servora_user");
             window.location.href = "/login";
           }
         } catch {}
@@ -80,7 +80,7 @@ api.interceptors.request.use(
     }
 
     try {
-      const raw = localStorage.getItem("fixnearby_user");
+      const raw = localStorage.getItem("Servora_user");
       if (raw) {
         const userData = JSON.parse(raw);
         if (userData?.token) {

@@ -1,18 +1,18 @@
-# 🛠️ FixNearby System Architecture
+# 🛠️ Servora System Architecture
 
-Welcome to the **FixNearby System Architecture Documentation**. This document provides a comprehensive technical overview of the system design, repository directory structure, data flows, technology stack, and module interactions across the application.
+Welcome to the **Servora System Architecture Documentation**. This document provides a comprehensive technical overview of the system design, repository directory structure, data flows, technology stack, and module interactions across the application.
 
 ---
 
 ## 📖 Executive Summary
 
-**FixNearby** is a modern, open-source hyperlocal service marketplace connecting users with nearby skilled workers (electricians, plumbers, carpenters, cleaners, technicians) in real time. The platform is architected around a decoupled **MERN (MongoDB, Express, React, Node.js)** core, supplemented by a **FastAPI** Python service gateway, **Socket.IO** real-time event pipeline, **Redis / BullMQ** distributed queues, and **Leaflet.js** geospatial mapping.
+**Servora** is a modern, open-source hyperlocal service marketplace connecting users with nearby skilled workers (electricians, plumbers, carpenters, cleaners, technicians) in real time. The platform is architected around a decoupled **MERN (MongoDB, Express, React, Node.js)** core, supplemented by a **FastAPI** Python service gateway, **Socket.IO** real-time event pipeline, **Redis / BullMQ** distributed queues, and **Leaflet.js** geospatial mapping.
 
 ---
 
 ## 🏗️ High-Level System Architecture
 
-FixNearby uses a decoupled client-server architecture. The frontend application communicates with the backend via RESTful APIs and Socket.IO WebSocket connections.
+Servora uses a decoupled client-server architecture. The frontend application communicates with the backend via RESTful APIs and Socket.IO WebSocket connections.
 
 ```mermaid
 graph TD
@@ -69,7 +69,7 @@ graph TD
 ## 📁 Repository Directory Structure
 
 ```
-FixNearby/
+Servora/
 ├── .github/                  # GitHub Actions CI/CD workflows (ci.yml, ci-quality.yml)
 ├── client/                   # React + Vite Frontend Application
 │   ├── src/
@@ -172,8 +172,8 @@ To get up and running locally:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/sanket1035/FixNearby.git
-cd FixNearby
+git clone https://github.com/sanket1035/Servora.git
+cd Servora
 
 # 2. Install dependencies for server and client
 cd server && npm install

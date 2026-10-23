@@ -134,7 +134,7 @@ app.use(
         styleSrc: ["'self'", "'unsafe-inline'", "https://fonts.googleapis.com"],
         fontSrc: ["'self'", "https://fonts.gstatic.com"],
         imgSrc: ["'self'", "data:", "blob:", "https://images.unsplash.com", "https://*.cloudinary.com"],
-        connectSrc: ["'self'", "http://localhost:5000", "https://api.fixnearby.com", "ws://localhost:5000"],
+        connectSrc: ["'self'", "http://localhost:5000", "https://api.Servora.com", "ws://localhost:5000"],
         frameAncestors: ["'none'"],
         formAction: ["'self'"],
         baseUri: ["'self'"],

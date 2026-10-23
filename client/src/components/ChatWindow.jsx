@@ -182,7 +182,7 @@ const ChatWindow = ({ conversation, messages, onSendMessage, isTyping }) => {
                         <div>
                           <p className="text-xs font-bold text-slate-900">Verified Service Professional</p>
                           <p className="mt-1 text-[11px] leading-relaxed text-slate-600">
-                            Identity document and background check verified by FixNearby Accreditation Trust Team.
+                            Identity document and background check verified by Servora Accreditation Trust Team.
                           </p>
                           <div className="mt-2 flex items-center gap-1.5 text-[10px] font-semibold text-cyan-700 bg-cyan-50 px-2 py-1 rounded-md">
                             <span>✓ Identity Verified</span>

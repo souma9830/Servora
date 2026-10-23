@@ -57,7 +57,7 @@
     },
     "register": {
       "title": "অ্যাকাউন্ট তৈরি করুন",
-      "subtitle": "FixNearby-তে গ্রাহক হিসেবে যোগ দিন",
+      "subtitle": "Servora-তে গ্রাহক হিসেবে যোগ দিন",
       "nameLabel": "পুরো নাম",
       "namePlaceholder": "জন ডো",
       "emailLabel": "ইমেইল",
@@ -75,7 +75,7 @@
   "worker": {
     "register": {
       "title": "পেশাদার হন",
-      "subtitle": "FixNearby-তে যোগ দিন এবং আপনার সেবা প্রদান শুরু করুন",
+      "subtitle": "Servora-তে যোগ দিন এবং আপনার সেবা প্রদান শুরু করুন",
       "submit": "পেশাদার হিসেবে নিবন্ধন করুন",
       "submitting": "নিবন্ধন হচ্ছে..."
     },

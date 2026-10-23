@@ -7,7 +7,7 @@ console.log('1. Testing evidence URL sanitization...');
 const testUrls = [
   'https://s3.amazonaws.com/bucket/evidence1.jpg',
   'invalid-url-schema',
-  'http://cdn.fixnearby.com/proof.png',
+  'http://cdn.Servora.com/proof.png',
   'javascript:alert(1)'
 ];
 

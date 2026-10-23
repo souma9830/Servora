@@ -17,7 +17,7 @@ const PrivacyPolicy = () => {
         <section className="mb-6">
           <h2 className="text-xl font-semibold mb-2">1. Introduction</h2>
           <p className="text-sm text-gray-600">
-            FixNearby respects your privacy and is committed to protecting your personal data.
+            Servora respects your privacy and is committed to protecting your personal data.
             This Privacy Policy explains how we collect, use, and safeguard your information when you use our platform.
           </p>
         </section>
@@ -66,7 +66,7 @@ const PrivacyPolicy = () => {
         <section className="mb-6">
           <h2 className="text-xl font-semibold mb-2">6. Cookies & Tracking</h2>
           <p className="text-sm text-gray-600">
-            FixNearby may use cookies to enhance user experience, remember preferences,
+            Servora may use cookies to enhance user experience, remember preferences,
             and analyze platform usage.
           </p>
         </section>
@@ -96,7 +96,7 @@ const PrivacyPolicy = () => {
           <p className="text-sm text-gray-600">
             If you have any questions about this Privacy Policy, please contact us at:
             <br />
-            <span className="font-medium">support@fixnearby.com</span>
+            <span className="font-medium">support@Servora.com</span>
           </p>
         </section>
 

@@ -9,7 +9,7 @@ import crypto from 'crypto';
 // @access  Private
 export const setupMfa = async (req, res, next) => {
   try {
-    const userEmail = req.user.email || 'user@fixnearby.com';
+    const userEmail = req.user.email || 'user@Servora.com';
     const { secret, otpauthUrl } = generateTotpSecret(userEmail);
 
     res.status(200).json({

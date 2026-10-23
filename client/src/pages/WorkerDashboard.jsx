@@ -34,7 +34,7 @@ const WorkerDashboard = () => {
   useEffect(() => {
     const fetchWorkerDashboardData = async () => {
       try {
-        const raw = localStorage.getItem("fixnearby_user");
+        const raw = localStorage.getItem("Servora_user");
         if (raw) {
           const parsed = JSON.parse(raw);
           setWorker(parsed);
@@ -74,7 +74,7 @@ const WorkerDashboard = () => {
   }, []);
 
   const handleLogout = () => {
-    localStorage.removeItem("fixnearby_user");
+    localStorage.removeItem("Servora_user");
     navigate("/worker/login");
   };
 

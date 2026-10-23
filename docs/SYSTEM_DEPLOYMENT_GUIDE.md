@@ -1,4 +1,4 @@
-# FixNearby Production Deployment & Operations Guide
+# Servora Production Deployment & Operations Guide
 
 ## Infrastructure Requirements
 * Node.js v18+ LTS Runtime
@@ -11,10 +11,10 @@
 ```env
 PORT=5000
 NODE_ENV=production
-MONGODB_URI=mongodb+srv://<user>:<password>@cluster.mongodb.net/fixnearby
+MONGODB_URI=mongodb+srv://<user>:<password>@cluster.mongodb.net/Servora
 REDIS_URL=redis://default:<password>@redis-server:6379
 JWT_SECRET=super_secret_production_key_min_64_chars
-CORS_ALLOWED_ORIGINS=https://fixnearby.com,https://app.fixnearby.com
+CORS_ALLOWED_ORIGINS=https://Servora.com,https://app.Servora.com
 STRIPE_SECRET_KEY=sk_live_...
 STRIPE_WEBHOOK_SECRET=whsec_...
 ```

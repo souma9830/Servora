@@ -1,4 +1,4 @@
-# PR and Issue Bodies — FixNearby 10 Feature Branches
+# PR and Issue Bodies — Servora 10 Feature Branches
 
 ---
 
@@ -574,7 +574,7 @@ The old Redis 3.0 (from `winget install Redis`) is incompatible — BullMQ requi
 **Option A — Docker (recommended):**
 ```bash
 # Start Docker Desktop first, then:
-docker run -d -p 6379:6379 --name fixnearby-redis redis:7
+docker run -d -p 6379:6379 --name Servora-redis redis:7
 ```
 
 **Option B — Memurai (Windows-native, Redis-compatible):**
@@ -592,7 +592,7 @@ wsl redis-server
 
 ### Testing
 1. `cd server && npm run dev` — server starts on port 5000 without Redis or MongoDB
-2. `curl http://localhost:5000/api/health` — returns `{ status: 'success', message: 'FixNearby API is running' }`
+2. `curl http://localhost:5000/api/health` — returns `{ status: 'success', message: 'Servora API is running' }`
 3. `cd client && npm run dev` — frontend renders without crash overlay
 4. Start Redis via Docker/Memurai, restart backend — verify `[Worker] Notification background worker listening...` shows Redis is connected
 5. Start MongoDB, restart backend — verify `[BullMQ Expiry Worker]: Registered BullMQ consumer.` shows worker is active

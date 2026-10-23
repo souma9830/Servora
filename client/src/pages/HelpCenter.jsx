@@ -125,7 +125,7 @@ const HelpCenter = () => {
           </h1>
 
           <p className="mt-5 text-gray-300 max-w-2xl mx-auto">
-            Browse FAQs and find quick solutions for FixNearby.
+            Browse FAQs and find quick solutions for Servora.
           </p>
 
           <div className="max-w-2xl mx-auto mt-10">

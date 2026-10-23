@@ -17,7 +17,7 @@ assert(fs.existsSync(archDocPath), 'ARCHITECTURE.md must exist in root directory
 const content = fs.readFileSync(archDocPath, 'utf8');
 
 // 3. Verify key sections
-assert(content.includes('# 🛠️ FixNearby System Architecture'), 'Doc contains main title');
+assert(content.includes('# 🛠️ Servora System Architecture'), 'Doc contains main title');
 assert(content.includes('## 🏗️ High-Level System Architecture'), 'Doc contains High-Level System Architecture section');
 assert(content.includes('## 💻 Technology Stack Breakdown'), 'Doc contains Tech Stack section');
 assert(content.includes('## 📁 Repository Directory Structure'), 'Doc contains Directory Structure section');

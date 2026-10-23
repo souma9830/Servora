@@ -229,7 +229,7 @@ const Profile = () => {
       {/* Notification Preferences Section */}
       <section className="bg-white shadow-sm border border-slate-200 rounded-2xl p-6" aria-labelledby="notification-settings-heading">
         <h2 id="notification-settings-heading" className="text-xl font-semibold text-gray-900">Notification Preferences</h2>
-        <p className="mt-1 text-sm text-gray-500">Choose how FixNearby may contact you regarding bookings and security alerts.</p>
+        <p className="mt-1 text-sm text-gray-500">Choose how Servora may contact you regarding bookings and security alerts.</p>
         <div className="mt-5 space-y-4">
           {[
             ['email', 'Email notifications'],

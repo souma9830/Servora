@@ -121,7 +121,7 @@ const Register = () => {
         ...userData,
         phone: formData.phone,
       });
-      showToast("Registration successful! Welcome to FixNearby.");
+      showToast("Registration successful! Welcome to Servora.");
 
       setFormData({ name: "", email: "", phone: "", password: "" });
       navigate("/dashboard");
@@ -155,7 +155,7 @@ const Register = () => {
             Create an account
           </h2>
           <p className="mt-2 text-base sm:text-sm text-gray-600">
-            Join FixNearby and get started
+            Join Servora and get started
           </p>
         </div>
 

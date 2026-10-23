@@ -1,7 +1,7 @@
 /**
  * logger.js
  *
- * Structured JSON logging utility for the FixNearby server.
+ * Structured JSON logging utility for the Servora server.
  *
  * ## Why structured logging?
  * console.log() outputs unformatted strings:

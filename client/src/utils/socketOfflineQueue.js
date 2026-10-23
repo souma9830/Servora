@@ -3,7 +3,7 @@
  * Buffers socket events when connection is lost, persisting to LocalStorage and auto-flushing on reconnect.
  */
 
-const STORAGE_KEY = 'fixnearby_socket_offline_queue';
+const STORAGE_KEY = 'Servora_socket_offline_queue';
 
 export const enqueueOfflineEvent = (eventName, data) => {
   const queue = getOfflineQueue();

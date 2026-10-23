@@ -1,7 +1,7 @@
-# FixNearby Real-Time Socket.IO Protocol Specification
+# Servora Real-Time Socket.IO Protocol Specification
 
 ## Overview
-FixNearby relies on bidirectional WebSockets via Socket.IO for real-time messaging, emergency alerts, booking status transitions, and presence tracking.
+Servora relies on bidirectional WebSockets via Socket.IO for real-time messaging, emergency alerts, booking status transitions, and presence tracking.
 
 ## Socket Connection Handshake
 ```javascript

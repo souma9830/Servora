@@ -19,7 +19,7 @@ const faqs = [
     category: "Verification",
     question: "Are all workers verified?",
     answer:
-      "Yes, FixNearby verifies worker identity, experience, and service quality before approval.",
+      "Yes, Servora verifies worker identity, experience, and service quality before approval.",
   },
   {
     category: "Booking",
@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     category: "Professional",
-    question: "Can I become a professional on FixNearby?",
+    question: "Can I become a professional on Servora?",
     answer:
       "Yes! You can register as a worker from the 'Become a Pro' page and start receiving jobs.",
   },
@@ -76,7 +76,7 @@ const FAQ = () => {
 
           <p className="mt-5 text-lg text-slate-600 max-w-2xl mx-auto">
             Find answers to common questions about bookings, workers,
-            payments, and services on FixNearby.
+            payments, and services on Servora.
           </p>
 
           {/* SEARCH BAR */}

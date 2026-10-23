@@ -74,11 +74,11 @@ const TwoFactorSetup = ({ onClose, onSuccess }) => {
 
   const downloadRecoveryCodes = () => {
     const element = document.createElement("a");
-    const file = new Blob([`FixNearby 2FA Recovery Codes\nGenerated on: ${new Date().toLocaleString()}\n\n` + recoveryCodes.join("\n")], {
+    const file = new Blob([`Servora 2FA Recovery Codes\nGenerated on: ${new Date().toLocaleString()}\n\n` + recoveryCodes.join("\n")], {
       type: "text/plain",
     });
     element.href = URL.createObjectURL(file);
-    element.download = "fixnearby-recovery-codes.txt";
+    element.download = "Servora-recovery-codes.txt";
     document.body.appendChild(element);
     element.click();
     document.body.removeChild(element);

@@ -2,8 +2,8 @@ import { useState, useEffect, useCallback, useRef } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { fetchSearchPresets, saveSearchPreset, deleteSearchPreset } from '../services/searchService';
 
-const SEARCH_HISTORY_KEY = 'fixnearby_search_history';
-const FAVORITE_SEARCHES_KEY = 'fixnearby_favorite_searches';
+const SEARCH_HISTORY_KEY = 'Servora_search_history';
+const FAVORITE_SEARCHES_KEY = 'Servora_favorite_searches';
 const MAX_HISTORY_ITEMS = 10;
 
 /**

@@ -1,6 +1,6 @@
-# FixNearby Architecture Documentation
+# Servora Architecture Documentation
 
-This document describes the high-level system architecture, service components, background workers, and internal data processing patterns of the FixNearby application.
+This document describes the high-level system architecture, service components, background workers, and internal data processing patterns of the Servora application.
 
 For detailed REST endpoints and Socket.IO contracts, see:
 - [API Specification](./API_SPECIFICATION.md)
@@ -16,7 +16,7 @@ For detailed REST endpoints and Socket.IO contracts, see:
 
 ## 🏗️ System Overview
 
-FixNearby is designed using a decoupled client-server model to ensure independent scaling, modular development, and separation of concerns.
+Servora is designed using a decoupled client-server model to ensure independent scaling, modular development, and separation of concerns.
 
 ```mermaid
 graph TD

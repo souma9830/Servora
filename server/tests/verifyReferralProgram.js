@@ -18,7 +18,7 @@ import { getOrCreateReferralCode } from '../controllers/referralController.js';
 async function testReferralProgram() {
   console.log('--- Testing Referral & Rewards Program ---');
   try {
-    const mongoUri = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/FixNearby';
+    const mongoUri = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/Servora';
     await mongoose.connect(mongoUri);
     console.log(' Connected to MongoDB:', mongoose.connection.name);
 
@@ -43,7 +43,7 @@ async function testReferralProgram() {
       referredEmail: `friend_${Date.now()}@example.com`,
       status: 'pending',
       rewardAmount: 500,
-      utmSource: 'fixnearby',
+      utmSource: 'Servora',
       utmMedium: 'referral_program',
       utmCampaign: 'invite_friends'
     });

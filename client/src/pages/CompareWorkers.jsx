@@ -223,7 +223,7 @@ const CompareWorkers = () => {
   const exportComparison = () => {
     exportToCSV(
       buildWorkerComparisonRows(workers),
-      `fixnearby-worker-comparison-${new Date().toISOString().slice(0, 10)}.csv`,
+      `Servora-worker-comparison-${new Date().toISOString().slice(0, 10)}.csv`,
     );
   };
 

@@ -1,6 +1,6 @@
 ---
 name: Security Vulnerability Report
-about: Report a security vulnerability to help keep FixNearby secure
+about: Report a security vulnerability to help keep Servora secure
 title: '[SECURITY] '
 labels: 'security'
 assignees: ''

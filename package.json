@@ -1,5 +1,5 @@
 {
-  "name": "fixnearby",
+  "name": "Servora",
   "version": "1.0.0",
   "scripts": {
     "build": "npm --prefix client run build",

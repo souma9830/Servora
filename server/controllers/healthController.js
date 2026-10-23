@@ -9,7 +9,7 @@ export const createHealthHandlers = ({
   const live = (req, res) => {
     res.status(200).json({
       status: 'ok',
-      service: 'fixnearby-api',
+      service: 'Servora-api',
       uptimeSeconds: Math.floor((Date.now() - startedAt) / 1000),
       timestamp: new Date().toISOString(),
     });

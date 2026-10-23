@@ -1,6 +1,6 @@
-# FixNearby Developer Guide 🛠️
+# Servora Developer Guide 🛠️
 
-Welcome! This guide consolidates all local development instructions, folder layouts, and coding rules for FixNearby.
+Welcome! This guide consolidates all local development instructions, folder layouts, and coding rules for Servora.
 
 ## Getting Started
 
@@ -13,7 +13,7 @@ Welcome! This guide consolidates all local development instructions, folder layo
 1. Copy `.env.example` in the server root to `.env` and fill in:
    ```env
    PORT=5000
-   MONGODB_URI=mongodb://localhost:27017/fixnearby
+   MONGODB_URI=mongodb://localhost:27017/Servora
    JWT_SECRET=your_jwt_secret
    ```
 2. Navigate to `server` and run `npm install`.

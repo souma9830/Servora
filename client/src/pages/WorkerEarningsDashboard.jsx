@@ -19,7 +19,7 @@ const WorkerEarningsDashboard = () => {
 
   const handleDownloadTaxReport = () => {
     if (!data) return;
-    const content = `FixNearby Worker Annual Tax Deduction Statement (Tax Year ${data.taxYear})\n` +
+    const content = `Servora Worker Annual Tax Deduction Statement (Tax Year ${data.taxYear})\n` +
       `Worker Name: ${data.workerName}\n` +
       `Generated Date: ${new Date().toLocaleString()}\n\n` +
       `Financial Summary:\n` +
@@ -34,7 +34,7 @@ const WorkerEarningsDashboard = () => {
     const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
     const link = document.createElement('a');
     link.href = URL.createObjectURL(blob);
-    link.download = `FixNearby_Tax_Statement_${data.taxYear}.txt`;
+    link.download = `Servora_Tax_Statement_${data.taxYear}.txt`;
     link.click();
     showToast('Tax Deduction Report downloaded successfully!', 'success');
   };

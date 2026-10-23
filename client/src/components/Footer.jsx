@@ -63,7 +63,7 @@ const Footer = () => {
               <FaTools className="text-blue-400 text-2xl" />
             </div>
             <h2 className="text-3xl font-extrabold text-white tracking-wide">
-              FixNearby
+              Servora
             </h2>
           </div>
 
@@ -165,7 +165,7 @@ const Footer = () => {
           <div className="mt-5 space-y-2.5 text-sm">
             <div className="flex items-center gap-3 text-gray-400">
               <FaEnvelope className="text-blue-400" />
-              support@fixnearby.com
+              support@Servora.com
             </div>
             <div className="flex items-center gap-3 text-gray-400">
               <FaPhoneAlt className="text-blue-400" />
@@ -240,7 +240,7 @@ const Footer = () => {
               {t("footer.terms")}
             </Link>
             <a
-              href="https://github.com/souma9830/FixNearby"
+              href="https://github.com/souma9830/Servora"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 hover:text-blue-400 transition"

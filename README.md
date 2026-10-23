@@ -1,10 +1,10 @@
-# FixNearby 🛠️
+# Servora 🛠️
 
 > A hyperlocal service platform connecting users with nearby service professionals.
 
 ## 📖 About the Project
 
-**FixNearby** is a web-based platform designed to connect people who need everyday services with skilled professionals available in their local area.
+**Servora** is a web-based platform designed to connect people who need everyday services with skilled professionals available in their local area.
 
 The platform can support services such as:
 
@@ -15,13 +15,13 @@ The platform can support services such as:
 - 🔨 Home repairs
 - 🛠️ Other local services
 
-The main goal of FixNearby is to make it simple for users to discover nearby service providers, view their details, and book services.
+The main goal of Servora is to make it simple for users to discover nearby service providers, view their details, and book services.
 
 ---
 
 ## 🎯 Project Overview
 
-FixNearby is built as a full-stack web application with a separate frontend and backend.
+Servora is built as a full-stack web application with a separate frontend and backend.
 
 ### Main Components
 
@@ -40,7 +40,7 @@ The project is designed so that additional features and services can be added as
 ## 🏗️ Project Structure
 
 ```text
-FixNearby/
+Servora/
 │
 ├── client/
 │   ├── src/
@@ -107,7 +107,7 @@ FixNearby/
 User
   │
   ▼
-Open FixNearby
+Open Servora
   │
   ▼
 Login / Register
@@ -361,7 +361,7 @@ Possible documentation includes:
 
 ## 📌 Project Status
 
-FixNearby is currently under active development.
+Servora is currently under active development.
 
 The application architecture includes the frontend, backend, database layer, authentication system, booking workflow, and supporting infrastructure required for further development.
 

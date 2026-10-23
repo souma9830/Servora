@@ -85,7 +85,7 @@ const Contact = () => {
     {
       icon: <FaEnvelope />,
       title: "Email Us",
-      text: "support@fixnearby.com",
+      text: "support@Servora.com",
       bg: "bg-blue-100 dark:bg-blue-900/30",
       color: "text-blue-600 dark:text-blue-400",
     },
@@ -150,7 +150,7 @@ const Contact = () => {
             className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-blue-100 md:text-xl"
           >
             Have questions, feedback, or need support? Reach out to the
-            FixNearby team anytime — we’d love to hear from you.
+            Servora team anytime — we’d love to hear from you.
           </motion.p>
         </div>
       </section>

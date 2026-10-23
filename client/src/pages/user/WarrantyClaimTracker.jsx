@@ -21,7 +21,7 @@ const WarrantyClaimTracker = ({ bookingId, originalWorkerId }) => {
         jobCompletionDate: new Date()
       });
       setClaim(res.data);
-      setMsg('Warranty claim submitted under 30-Day FixNearby Satisfaction Guarantee!');
+      setMsg('Warranty claim submitted under 30-Day Servora Satisfaction Guarantee!');
     } catch (err) {
       setMsg(err.response?.data?.message || 'Claim filing failed');
     } finally {

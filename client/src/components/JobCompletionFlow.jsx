@@ -91,7 +91,7 @@ const JobCompletionFlow = ({
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2 rounded-full bg-white/20 px-3.5 py-1 text-xs font-bold backdrop-blur-md">
               <Lock className="h-3.5 w-3.5 text-emerald-300" />
-              <span>FixNearby Escrow Protection</span>
+              <span>Servora Escrow Protection</span>
             </div>
             <span className="text-xs text-blue-100 font-medium">100% Guaranteed</span>
           </div>
@@ -128,7 +128,7 @@ const JobCompletionFlow = ({
                   <span className="font-bold text-slate-900 dark:text-white">${releasedData.totalAmount || totalAmount}</span>
                 </div>
                 <div className="flex justify-between font-medium text-slate-500">
-                  <span>FixNearby Platform Fee (10%):</span>
+                  <span>Servora Platform Fee (10%):</span>
                   <span>-${releasedData.platformFee || platformFee}</span>
                 </div>
                 <div className="flex justify-between font-bold text-emerald-600 dark:text-emerald-400 pt-2 border-t border-slate-200 dark:border-slate-700 text-sm">

@@ -18,7 +18,7 @@ export const createWorkerVCard = (worker, profileUrl) => {
   const location = formatLocation(worker.location);
   const rating = Number(worker.rating ?? worker.averageRating);
   const note = [
-    `FixNearby ${profession}`,
+    `Servora ${profession}`,
     Number.isFinite(rating) ? `Rating: ${rating}/5` : null,
     worker.verificationStatus === 'verified' || worker.verified ? 'Verified professional' : null,
   ].filter(Boolean).join('. ');
@@ -27,7 +27,7 @@ export const createWorkerVCard = (worker, profileUrl) => {
     'BEGIN:VCARD',
     'VERSION:3.0',
     `FN:${escapeVCardText(worker.name)}`,
-    'ORG:FixNearby',
+    'ORG:Servora',
     `TITLE:${escapeVCardText(profession)}`,
     location ? `ADR:;;${escapeVCardText(location)};;;;` : null,
     profileUrl ? `URL:${profileUrl}` : null,
@@ -44,7 +44,7 @@ export const downloadWorkerVCard = (worker, profileUrl) => {
   const link = document.createElement('a');
   const slug = worker.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
   link.href = url;
-  link.download = `fixnearby-${slug || 'professional'}.vcf`;
+  link.download = `Servora-${slug || 'professional'}.vcf`;
   document.body.appendChild(link);
   link.click();
   link.remove();

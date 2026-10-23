@@ -6,7 +6,7 @@ import Wallet from '../models/Wallet.js';
 
 async function runTest() {
   console.log("--- STARTING WALLET PRICE VALIDATION TEST ---");
-  await mongoose.connect(process.env.MONGO_URI || 'mongodb://localhost:27017/fixnearby_test');
+  await mongoose.connect(process.env.MONGO_URI || 'mongodb://localhost:27017/Servora_test');
   
   const testUser = await User.create({
     name: 'Wallet Tester',

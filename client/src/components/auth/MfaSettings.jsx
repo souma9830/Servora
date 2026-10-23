@@ -70,11 +70,11 @@ const MfaSettings = () => {
 
   const handleDownloadBackupCodes = () => {
     if (backupCodes.length === 0) return;
-    const content = `FixNearby 2FA Emergency Recovery Backup Codes\nGenerated: ${new Date().toLocaleString()}\n\n` + backupCodes.map((c, i) => `${i + 1}. ${c}`).join('\n');
+    const content = `Servora 2FA Emergency Recovery Backup Codes\nGenerated: ${new Date().toLocaleString()}\n\n` + backupCodes.map((c, i) => `${i + 1}. ${c}`).join('\n');
     const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
     const link = document.createElement('a');
     link.href = URL.createObjectURL(blob);
-    link.download = `FixNearby_2FA_Backup_Codes_${Date.now()}.txt`;
+    link.download = `Servora_2FA_Backup_Codes_${Date.now()}.txt`;
     link.click();
     showToast('Emergency backup codes downloaded!', 'success');
   };

@@ -17,7 +17,7 @@ const TermsOfService = () => {
         <section className="mb-6">
           <h2 className="text-xl font-semibold mb-2">1. Introduction</h2>
           <p className="text-sm text-gray-600">
-            Welcome to FixNearby. By accessing or using our platform, you agree to be bound by these Terms of Service.
+            Welcome to Servora. By accessing or using our platform, you agree to be bound by these Terms of Service.
             If you do not agree, please do not use the platform.
           </p>
         </section>
@@ -26,7 +26,7 @@ const TermsOfService = () => {
         <section className="mb-6">
           <h2 className="text-xl font-semibold mb-2">2. Services</h2>
           <p className="text-sm text-gray-600">
-            FixNearby connects users with independent service providers such as plumbers, electricians, and cleaners.
+            Servora connects users with independent service providers such as plumbers, electricians, and cleaners.
             We do not directly provide these services and are not responsible for the quality of work performed.
           </p>
         </section>
@@ -45,7 +45,7 @@ const TermsOfService = () => {
         <section className="mb-6">
           <h2 className="text-xl font-semibold mb-2">4. Bookings & Payments</h2>
           <p className="text-sm text-gray-600">
-            All bookings are agreements between users and service providers. FixNearby is not responsible for payment disputes,
+            All bookings are agreements between users and service providers. Servora is not responsible for payment disputes,
             cancellations, or service outcomes.
           </p>
         </section>
@@ -62,7 +62,7 @@ const TermsOfService = () => {
         <section className="mb-6">
           <h2 className="text-xl font-semibold mb-2">6. Limitation of Liability</h2>
           <p className="text-sm text-gray-600">
-            FixNearby shall not be liable for any damages arising from the use of the platform, including service quality,
+            Servora shall not be liable for any damages arising from the use of the platform, including service quality,
             delays, or disputes between users and workers.
           </p>
         </section>
@@ -87,7 +87,7 @@ const TermsOfService = () => {
         <section>
           <h2 className="text-xl font-semibold mb-2">9. Contact</h2>
           <p className="text-sm text-gray-600">
-            If you have any questions about these Terms, please contact us at support@fixnearby.com.
+            If you have any questions about these Terms, please contact us at support@Servora.com.
           </p>
         </section>
 

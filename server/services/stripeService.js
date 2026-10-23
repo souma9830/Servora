@@ -11,9 +11,9 @@ const CURRENCY_RATES = {
   GBP: 0.79
 };
 
-export const createStripeConnectAccount = async (workerEmail = 'worker@fixnearby.com') => {
+export const createStripeConnectAccount = async (workerEmail = 'worker@Servora.com') => {
   const stripeAccountId = `acct_1M${crypto.randomBytes(8).toString('hex')}`;
-  const onboardingUrl = `https://connect.stripe.com/express/oauth/authorize?response_type=code&client_id=ca_FixNearbyTest&scope=read_write&stripe_user[email]=${encodeURIComponent(workerEmail)}`;
+  const onboardingUrl = `https://connect.stripe.com/express/oauth/authorize?response_type=code&client_id=ca_ServoraTest&scope=read_write&stripe_user[email]=${encodeURIComponent(workerEmail)}`;
 
   return {
     stripeAccountId,

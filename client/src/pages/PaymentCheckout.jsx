@@ -347,10 +347,10 @@ const PaymentCheckout = () => {
                 </div>
                 <div>
                   <h4 className="text-sm font-extrabold text-emerald-900 dark:text-emerald-300">
-                    FixNearby Escrow Protection
+                    Servora Escrow Protection
                   </h4>
                   <p className="mt-1 text-xs text-emerald-800 leading-relaxed dark:text-emerald-400">
-                    Your funds are held securely in Escrow by FixNearby and will only be released when you approve the completed job.
+                    Your funds are held securely in Escrow by Servora and will only be released when you approve the completed job.
                   </p>
                 </div>
               </div>

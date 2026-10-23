@@ -36,7 +36,7 @@ export const downloadCivicIssuesGeoJson = (issues) => {
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;
-  link.download = `fixnearby-civic-issues-${new Date().toISOString().slice(0, 10)}.geojson`;
+  link.download = `Servora-civic-issues-${new Date().toISOString().slice(0, 10)}.geojson`;
   document.body.appendChild(link);
   link.click();
   link.remove();

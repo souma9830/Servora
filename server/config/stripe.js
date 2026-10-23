@@ -5,7 +5,7 @@ let stripeInstance = {
 
 try {
   const StripeModule = (await import('stripe')).default;
-  const stripeSecretKey = process.env.STRIPE_SECRET_KEY || 'sk_test_mock_fixnearby_secret_key_12345';
+  const stripeSecretKey = process.env.STRIPE_SECRET_KEY || 'sk_test_mock_Servora_secret_key_12345';
   stripeInstance = new StripeModule(stripeSecretKey, {
     apiVersion: '2023-10-16',
     maxNetworkRetries: 2,
